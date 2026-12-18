@@ -1,4 +1,4 @@
-const sButtonsListUrl = 'https://raw.githubusercontent.com/jaroslavjerhot/abroadInfo/main/v2/data/buttonsList.csv'
+const sButtonsListUrl = 'https://raw.githubusercontent.com/jaroslavjerhot/abroadInfo/main/docs/data/buttonsList.csv'
 const sMediaListUrl = 'https://raw.githubusercontent.com/jaroslavjerhot/abroadInfo/main/data/mediaList.csv'
 const sCountryListUrl = 'https://raw.githubusercontent.com/jaroslavjerhot/abroadInfo/main/data/countryList.csv'
 
